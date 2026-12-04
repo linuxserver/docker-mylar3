@@ -47,7 +47,7 @@ gui-64                  UNKNOWN           binary
 gui-arm64               UNKNOWN           binary                   
 icu-data-en             78.1-r0           apk                      
 icu-libs                78.1-r0           apk                      
-idna                    3.20              python                   
+idna                    3.21              python                   
 importlib-metadata      8.7.1             python                   
 jaraco-collections      5.2.1             python                   
 jaraco-context          6.1.0             python                   
@@ -65,7 +65,7 @@ libbz2                  1.0.8-r6          apk
 libcrypto3              3.5.9-r1          apk                      
 libcurl                 8.23.0-r0         apk                      
 libexpat                2.11.0-r0         apk                      
-libffi                  3.8.1-r0          apk                      
+libffi                  3.8.2-r0          apk                      
 libgcc                  15.2.0-r5         apk                      
 libidn2                 2.3.8-r0          apk                      
 libintl                 1.0-r0            apk                      
@@ -110,7 +110,7 @@ platformdirs            4.4.0             python
 portend                 3.2.1             python                   
 procps-ng               4.0.6-r0          apk                      
 pyc                     3.14.10-r2        apk                      
-pycryptodome            4.6.0             python                   
+pycryptodome            4.7.0             python                   
 pydantic                2.14.4            python                   
 pydantic-core           2.50.5            python                   
 pygments                2.21.0            python                   
@@ -128,14 +128,14 @@ requests                2.34.2            python
 rich                    15.0.0            python                   
 scanelf                 1.3.9-r1          apk                      
 setuptools              84.2.1            python                   
-shadow                  4.18.0-r1         apk                      
+shadow                  4.20.4-r0         apk                      
 shellingham             1.5.4             python                   
 simdjson                4.2.4-r0          apk                      
 simdutf                 9.0.0-r0          apk                      
 simplejson              4.3.0             python                   
 six                     1.17.0            python                   
 skalibs-libs            2.15.0.0-r0       apk                      
-soupsieve               4.1.3             python                   
+soupsieve               4.1.4             python                   
 sqlite-libs             3.53.4-r0         apk                      
 ssl_client              1.37.0-r31        apk                      
 tempora                 5.13.0            python                   
@@ -157,4 +157,4 @@ xz-libs                 5.8.4-r0          apk
 zc-lockfile             4.1               python                   
 zipp                    3.23.0            python                   
 zlib                    1.4-r0            apk                      
-zstd-libs               1.5.7-r2          apk                      
+zstd-libs               1.6.0-r1          apk                      
