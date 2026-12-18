@@ -34,14 +34,14 @@ debconf                 1.5.79ubuntu1                            deb
 debianutils             5.5-1ubuntu2                             deb                      
 diffutils               1:3.8-0ubuntu2.1                         deb                      
 dirmngr                 2.2.27-3ubuntu2.5                        deb                      
-dpkg                    1.21.1ubuntu2.6                          deb                      
-dpkg-dev                1.21.1ubuntu2.6                          deb                      
+dpkg                    1.21.1ubuntu2.7                          deb                      
+dpkg-dev                1.21.1ubuntu2.7                          deb                      
 e2fsprogs               1.46.5-2ubuntu1.2                        deb                      
 feedparser              6.0.14                                   python                   
 feedparser-sgmllib      2.1.0                                    python                   
 findutils               4.8.0-1ubuntu3                           deb                      
 freeglut3               2.8.1-6                                  deb                      
-gcc-12-base             12.3.0-1ubuntu1~22.04.4                  deb                      
+gcc-12-base             12.3.0-1ubuntu1~22.04.5                  deb                      
 gnupg                   2.2.27-3ubuntu2.5                        deb                      
 gnupg-l10n              2.2.27-3ubuntu2.5                        deb                      
 gnupg-utils             2.2.27-3ubuntu2.5                        deb                      
@@ -69,7 +69,7 @@ jaraco-functools        4.4.0                                    python
 jaraco-functools        4.6.0                                    python                   
 jaraco-text             4.0.0                                    python                   
 jaraco-text             4.3.0                                    python                   
-jq                      1.6-2.1ubuntu3.3                         deb                      
+jq                      1.6-2.1ubuntu3.4                         deb                      
 libacl1                 2.3.1-1                                  deb                      
 libapt-pkg6.0           2.4.15ubuntu0.1                          deb                      
 libassuan0              2.5.5-1build1                            deb                      
@@ -102,7 +102,7 @@ libelf1                 0.186-1ubuntu0.2                         deb
 libexpat1               2.4.7-1ubuntu0.13                        deb                      
 libext2fs2              1.46.5-2ubuntu1.2                        deb                      
 libffi8                 3.4.2-4                                  deb                      
-libgcc-s1               12.3.0-1ubuntu1~22.04.4                  deb                      
+libgcc-s1               12.3.0-1ubuntu1~22.04.5                  deb                      
 libgcrypt20             1.9.4-3ubuntu3.3                         deb                      
 libgif7                 5.1.9-2ubuntu0.3                         deb                      
 libgl1                  1.4.0-1                                  deb                      
@@ -122,7 +122,7 @@ libjbig0                2.1-3.1ubuntu0.22.04.1                   deb
 libjpeg-turbo8          2.1.2-0ubuntu1                           deb                      
 libjpeg8                8c-2ubuntu10                             deb                      
 libjpeg9                1:9d-1                                   deb                      
-libjq1                  1.6-2.1ubuntu3.3                         deb                      
+libjq1                  1.6-2.1ubuntu3.4                         deb                      
 libjs-jquery            3.6.0+dfsg+~3.5.13-1                     deb                      
 libk5crypto3            1.19.2-2ubuntu0.12                       deb                      
 libkeyutils1            1.6.1-2ubuntu3                           deb                      
@@ -176,7 +176,7 @@ libsqlite3-0            3.37.2-2ubuntu0.10                       deb
 libss2                  1.46.5-2ubuntu1.2                        deb                      
 libssh-4                0.9.6-2ubuntu0.22.04.9                   deb                      
 libssl3                 3.0.2-0ubuntu1.31                        deb                      
-libstdc++6              12.3.0-1ubuntu1~22.04.4                  deb                      
+libstdc++6              12.3.0-1ubuntu1~22.04.5                  deb                      
 libsystemd0             249.11-0ubuntu3.23                       deb                      
 libtasn1-6              4.18.0-4ubuntu0.2                        deb                      
 libtiff5                4.3.0-6ubuntu0.15                        deb                      
@@ -217,7 +217,7 @@ login                   1:4.8.1-2ubuntu2.3                       deb
 logsave                 1.46.5-2ubuntu1.2                        deb                      
 lsb-base                11.1.0ubuntu4                            deb                      
 mako                    1.4.3                                    python                   
-markdown-it-py          4.3.0                                    python                   
+markdown-it-py          4.4.0                                    python                   
 markupsafe              3.0.4                                    python                   
 mawk                    1.3.4.20200120-3                         deb                      
 mdurl                   0.1.2                                    python                   
@@ -235,8 +235,8 @@ openssl                 3.0.2-0ubuntu1.31                        deb
 packaging               26.3                                     python                   
 packaging               26.4                                     python                   
 passwd                  1:4.8.1-2ubuntu2.3                       deb                      
-perl                    5.34.0-3ubuntu1.11                       deb                      
-perl-base               5.34.0-3ubuntu1.11                       deb                      
+perl                    5.34.0-3ubuntu1.13                       deb                      
+perl-base               5.34.0-3ubuntu1.13                       deb                      
 pillow                  12.3.0                                   python                   
 pinentry-curses         1.1.1-1build2                            deb                      
 pip                     26.3.1                                   python                   
@@ -244,7 +244,7 @@ platformdirs            4.4.0                                    python
 portend                 3.2.1                                    python                   
 procps                  2:3.3.17-6ubuntu2.1                      deb                      
 publicsuffix            20211207.1025-1                          deb                      
-pycryptodome            4.7.0                                    python                   
+pycryptodome            4.8.0                                    python                   
 pydantic                2.14.4                                   python                   
 pydantic-core           2.50.5                                   python                   
 pygments                2.21.0                                   python                   
@@ -256,7 +256,7 @@ python3-distutils       3.10.8-1~22.04                           deb
 python3-lib2to3         3.10.8-1~22.04                           deb                      
 python3-minimal         3.10.6-1~22.04.1                         deb                      
 python3-pip-whl         22.0.2+dfsg-1ubuntu0.7                   deb                      
-python3-setuptools-whl  59.6.0-1.2ubuntu0.22.04.3                deb                      
+python3-setuptools-whl  59.6.0-1.2ubuntu0.22.04.4                deb                      
 python3-venv            3.10.6-1~22.04.1                         deb                      
 python3.10              3.10.12-1~22.04.19                       deb                      
 python3.10-minimal      3.10.12-1~22.04.19                       deb                      
@@ -274,7 +274,7 @@ simplejson              4.3.0                                    python
 six                     1.17.0                                   python                   
 soupsieve               2.10                                     python                   
 sysvinit-utils          3.01-1ubuntu1                            deb                      
-tar                     1.34+dfsg-1ubuntu0.1.22.04.6             deb                      
+tar                     1.34+dfsg-1ubuntu0.1.22.04.7             deb                      
 tempora                 5.13.0                                   python                   
 tenacity                9.2.1                                    python                   
 tomli                   2.4.0                                    python                   
