@@ -4,7 +4,7 @@ Simple Launcher         1.1.0.14                                 binary  (+5 dup
 adduser                 3.118ubuntu5                             deb                      
 annotated-doc           0.0.6                                    python                   
 annotated-types         0.8.0                                    python                   
-apscheduler             3.11.3                                   python                   
+apscheduler             3.11.4                                   python                   
 apt                     2.4.15ubuntu0.1                          deb                      
 apt-utils               2.4.15ubuntu0.1                          deb                      
 autocommand             2.2.2                                    python                   
@@ -28,7 +28,7 @@ cli-arm64               UNKNOWN                                  binary
 configparser            7.2.0                                    python                   
 coreutils               8.32-4.1ubuntu1.4                        deb                      
 cron                    3.0pl1-137ubuntu3                        deb                      
-curl                    7.81.0-1ubuntu1.30                       deb                      
+curl                    7.81.0-1ubuntu1.32                       deb                      
 dash                    0.5.11+git20210903+057cd650a4ed-3build1  deb                      
 debconf                 1.5.79ubuntu1                            deb                      
 debianutils             5.5-1ubuntu2                             deb                      
@@ -38,7 +38,7 @@ dpkg                    1.21.1ubuntu2.7                          deb
 dpkg-dev                1.21.1ubuntu2.7                          deb                      
 e2fsprogs               1.46.5-2ubuntu1.2                        deb                      
 feedparser              6.0.14                                   python                   
-feedparser-sgmllib      2.1.0                                    python                   
+feedparser-sgmllib      2.2.0                                    python                   
 findutils               4.8.0-1ubuntu3                           deb                      
 freeglut3               2.8.1-6                                  deb                      
 gcc-12-base             12.3.0-1ubuntu1~22.04.5                  deb                      
@@ -82,12 +82,12 @@ libbsd0                 0.11.5-1                                 deb
 libbz2-1.0              1.0.8-5ubuntu0.1                         deb                      
 libc-ares2              1.18.1-1ubuntu0.22.04.4                  deb                      
 libc-bin                2.35-0ubuntu3.19                         deb                      
-libc6                   2.35-0ubuntu3.19                         deb                      
+libc6                   2.35-0ubuntu3.20                         deb                      
 libcap-ng0              0.7.9-2.2build3                          deb                      
 libcap2                 1:2.44-1ubuntu0.22.04.3                  deb                      
 libcom-err2             1.46.5-2ubuntu1.2                        deb                      
 libcrypt1               1:4.4.27-1                               deb                      
-libcurl4                7.81.0-1ubuntu1.30                       deb                      
+libcurl4                7.81.0-1ubuntu1.32                       deb                      
 libdb5.3                5.3.28+dfsg1-0.8ubuntu3                  deb                      
 libdebconfclient0       0.261ubuntu1                             deb                      
 libdeflate0             1.10-2                                   deb                      
@@ -99,7 +99,7 @@ libdrm-radeon1          2.4.113-2~ubuntu0.22.04.1                deb
 libdrm2                 2.4.113-2~ubuntu0.22.04.1                deb                      
 libedit2                3.1-20210910-1build1                     deb                      
 libelf1                 0.186-1ubuntu0.2                         deb                      
-libexpat1               2.4.7-1ubuntu0.13                        deb                      
+libexpat1               2.4.7-1ubuntu0.14                        deb                      
 libext2fs2              1.46.5-2ubuntu1.2                        deb                      
 libffi8                 3.4.2-4                                  deb                      
 libgcc-s1               12.3.0-1ubuntu1~22.04.5                  deb                      
@@ -114,7 +114,7 @@ libglx0                 1.4.0-1                                  deb
 libgmp10                2:6.2.1+dfsg-3ubuntu1                    deb                      
 libgnutls30             3.7.3-4ubuntu1.9                         deb                      
 libgpg-error0           1.43-3                                   deb                      
-libgssapi-krb5-2        1.19.2-2ubuntu0.12                       deb                      
+libgssapi-krb5-2        1.19.2-2ubuntu0.13                       deb                      
 libhogweed6             3.7.3-1build2                            deb                      
 libicu70                70.1-2ubuntu1.2                          deb                      
 libidn2-0               2.3.2-2build1                            deb                      
@@ -124,10 +124,10 @@ libjpeg8                8c-2ubuntu10                             deb
 libjpeg9                1:9d-1                                   deb                      
 libjq1                  1.6-2.1ubuntu3.4                         deb                      
 libjs-jquery            3.6.0+dfsg+~3.5.13-1                     deb                      
-libk5crypto3            1.19.2-2ubuntu0.12                       deb                      
+libk5crypto3            1.19.2-2ubuntu0.13                       deb                      
 libkeyutils1            1.6.1-2ubuntu3                           deb                      
-libkrb5-3               1.19.2-2ubuntu0.12                       deb                      
-libkrb5support0         1.19.2-2ubuntu0.12                       deb                      
+libkrb5-3               1.19.2-2ubuntu0.13                       deb                      
+libkrb5support0         1.19.2-2ubuntu0.13                       deb                      
 libksba8                1.6.0-2ubuntu0.2                         deb                      
 libldap-2.5-0           2.5.20+dfsg-0ubuntu0.22.04.1             deb                      
 libldap-common          2.5.20+dfsg-0ubuntu0.22.04.1             deb                      
@@ -247,7 +247,7 @@ publicsuffix            20211207.1025-1                          deb
 pycryptodome            4.8.0                                    python                   
 pydantic                2.14.4                                   python                   
 pydantic-core           2.50.5                                   python                   
-pygments                2.21.0                                   python                   
+pygments                2.21.1                                   python                   
 pysocks                 1.7.1                                    python                   
 pystun                  0.1.0                                    python                   
 python-dateutil         3.0.0                                    python                   
